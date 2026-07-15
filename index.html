@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zepcruit — Find the best candidates</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo"><span class="zep">Zep</span><span class="cruit">cruit</span></div>
+    <div class="nav-right">
+      <div class="nav-pill">🔖 Saved <span class="badge" id="savedCount">0</span></div>
+      <div class="nav-pill">🔒 Unlocked <span class="badge">0</span></div>
+      <div class="credits-pill"><span class="z-icon">Z</span> 4000</div>
+      <div class="user-chip"><span class="avatar"></span> hr@zepcruit.ai</div>
+      <button class="logout-btn">Logout</button>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <h1>Find the <span class="accent">best candidates</span></h1>
+    <p>Describe your ideal candidate and we'll do the rest</p>
+
+    <div class="search-card">
+      <div class="sentence">
+        I am looking for a <span class="field" contenteditable="true">UX Designer</span>
+        with experience of <span class="field" contenteditable="true">2 - 3 years</span><br>
+        in <span class="field" contenteditable="true">B2C</span>
+        who is based in <span class="field" contenteditable="true">Mumbai, Pune</span> with an<br>
+        education background of <span class="field" contenteditable="true">B. Des, B. E</span>
+        with skills such as<br>
+        <span class="field" contenteditable="true">User Research, Prototyping, Wireframing</span>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="sub-grid">
+        <div>
+          <label>Other attributes or keywords</label>
+          <textarea class="keywords-box" placeholder="Figma, Design system, Collaboration"></textarea>
+          <div class="hint">Add comma separated keywords for better results</div>
+        </div>
+        <div>
+          <label>Number of profiles</label>
+          <select class="profiles">
+            <option>10</option>
+            <option>20</option>
+            <option>30</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="search-btn-wrap">
+        <button class="search-btn" id="searchBtn">Search Candidates</button>
+      </div>
+
+      <div class="loader-wrap" id="loaderWrap">
+        <div class="spinner"></div>
+        <p>Finding candidates that fit your requirements…</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="results" id="resultsSection">
+    <h2>Candidates</h2>
+    <div class="body-cols">
+      <div class="list-col" id="cardList"></div>
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-inner" id="sidebarInner"></div>
+      </aside>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
